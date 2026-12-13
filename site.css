@@ -1,0 +1,80 @@
+/* Extras for /fun content pages; base styles come from vasanthv.net's /assets/css/main.css */
+
+ul.game-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.prose ul.game-list li {
+  margin: 0;
+}
+
+.game-list__link {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  text-decoration: none;
+}
+
+.game-list__thumb {
+  flex: none;
+  width: 7.5rem;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+  background: var(--shade);
+  transition: opacity 0.15s ease;
+}
+
+.prose img.game-list__thumb {
+  display: block;
+}
+
+.game-list__thumb--numup {
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.game-list__link:hover .game-list__thumb {
+  opacity: 0.85;
+}
+
+.game-list__text {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.game-list__title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+}
+
+.game-list__link:hover .game-list__title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.game-list__desc {
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 34rem) {
+  .game-list__thumb {
+    width: 5.5rem;
+  }
+
+  .game-list__title {
+    font-size: 1.25rem;
+  }
+}
